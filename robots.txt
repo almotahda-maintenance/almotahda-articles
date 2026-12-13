@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://almotahda-maintenance.github.io/almotahda-articles/sitemap.xml
