@@ -1,72 +1,365 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>مقالات المتحدة | نصائح صيانة الأجهزة المنزلية</title>
-<meta name="description" content="مقالات إرشادية ونصائح عملية لصيانة الغسالات والثلاجات والديب فريزر وغسالات الأطباق والتكييفات والسخانات.">
+
+<title>مقالات المتحدة | دليل صيانة الأجهزة المنزلية</title>
+<meta name="description" content="اكتشف مقالات ونصائح المتحدة لصيانة الغسالات والثلاجات والديب فريزر وغسالات الأطباق والبوتاجازات والسخانات والتكييفات.">
 <link rel="canonical" href="https://almotahda-maintenance.github.io/almotahda-articles/">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#073b70">
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;padding:0;font-family:Tahoma,Arial,sans-serif;background:#f4f7fa;color:#263238;line-height:1.9}
-.topbar{background:#073d70;color:white;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.topbar strong{font-size:23px}
-.main-nav{background:#07569a;padding:12px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
-.main-nav>a,.main-nav summary{color:white;text-decoration:none;font-weight:bold;cursor:pointer}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:Tahoma,Arial,sans-serif;
+background:#f3f7fb;
+color:#26394d;
+line-height:1.9
+}
+a{text-decoration:none}
+
+.topbar{
+background:#062e55;
+color:white;
+padding:12px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:10px
+}
+.topbar strong{font-size:21px}
+.topbar span{font-size:14px;color:#dcecff}
+.topbar a{color:white;font-weight:bold;direction:ltr}
+
+.nav-wrap{
+background:white;
+box-shadow:0 3px 15px #102c4810;
+position:sticky;
+top:0;
+z-index:20
+}
+.main-nav{
+max-width:1200px;
+margin:auto;
+padding:13px 20px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap
+}
+.main-nav>a,.main-nav summary{
+color:#074b83;
+font-weight:bold;
+font-size:14px;
+cursor:pointer
+}
+.main-nav>a:hover,.main-nav summary:hover{color:#0795d1}
 .main-nav details{position:relative}
-.main-nav details[open]{background:white;padding:10px;border-radius:8px}
-.main-nav details a{display:block;background:white;color:#074b83;padding:9px 14px;border-bottom:1px solid #e4edf5;text-decoration:none}
-.hero{min-height:390px;background:linear-gradient(90deg,rgba(0,45,90,.12),rgba(0,45,90,.88)),url('./almotahda-hero.png.png') center/cover no-repeat;display:flex;align-items:center;justify-content:flex-end;padding:35px;border-radius:0 0 22px 22px}
-.hero-content{color:white;text-align:center;max-width:490px;text-shadow:0 2px 5px #07365e}
-.hero-content h2{font-size:38px;margin:0 0 8px}
-.hero-phone{display:inline-block;background:#ffcf19;color:#073d70;padding:9px 22px;border-radius:30px;font-size:27px;font-weight:bold;text-decoration:none;margin:12px 0;text-shadow:none}
-.action-buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.action-buttons a{color:white;text-decoration:none;padding:11px 20px;border-radius:30px;font-weight:bold}
+.main-nav details[open] summary{color:#0785bd}
+.main-nav details a{
+display:block;
+padding:9px 14px;
+color:#174c79;
+background:white;
+border-bottom:1px solid #edf1f5;
+font-size:13px;
+white-space:nowrap
+}
+.main-nav details a:hover{background:#edf7fd}
+.main-nav details[open] .dropdown{
+position:absolute;
+top:100%;
+right:0;
+min-width:210px;
+background:white;
+border-radius:10px;
+box-shadow:0 8px 25px #0002;
+overflow:hidden;
+z-index:30
+}
+
+.hero{
+min-height:430px;
+background:
+linear-gradient(90deg,rgba(0,45,90,.15),rgba(0,45,90,.88)),
+url('./almotahda-hero.png.png') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:flex-start;
+padding:45px 7%;
+border-radius:0 0 22px 22px
+}
+.hero-content{
+color:white;
+text-align:center;
+max-width:550px;
+text-shadow:0 2px 5px #07365e
+}
+.hero-label{
+display:inline-block;
+background:#ffffff24;
+border:1px solid #ffffff55;
+padding:5px 17px;
+border-radius:25px;
+font-size:13px;
+margin-bottom:12px
+}
+.hero-content h1{
+font-size:36px;
+line-height:1.5;
+margin:0 0 10px
+}
+.hero-content p{
+font-size:16px;
+margin:0 auto 15px;
+color:#eef7ff
+}
+.hero-phone{
+display:inline-block;
+background:#ffcf19;
+color:#073d70;
+padding:9px 24px;
+border-radius:30px;
+font-size:26px;
+font-weight:bold;
+margin:10px 0;
+text-shadow:none;
+direction:ltr
+}
+.action-buttons{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-top:12px
+}
+.action-buttons a{
+color:white;
+padding:10px 20px;
+border-radius:25px;
+font-weight:bold;
+font-size:14px
+}
 .call-btn{background:#07569a}
 .whatsapp-btn{background:#159b4b}
-.container{max-width:1050px;margin:25px auto;padding:20px}
-.intro{background:white;padding:22px;border-radius:10px;margin-bottom:25px}
-.category-title{color:#074b83;text-align:center;margin:35px 0 18px}
-.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
-.category-grid a{background:white;color:#07569a;border:1px solid #d5e5f5;border-radius:13px;padding:16px 8px;text-align:center;text-decoration:none;font-weight:bold;box-shadow:0 3px 9px #dce8f3}
-.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.article-card{background:white;padding:22px;border-radius:10px;border:1px solid #e1e8ed;box-shadow:0 4px 12px rgba(0,55,100,.08);transition:transform .2s}
-.article-card:hover{transform:translateY(-4px)}
-.article-card h2{font-size:21px;color:#17658a;margin-top:0}
-.article-card p{color:#53636d}
-.article-card a{display:inline-block;background:#07569a;color:white;padding:7px 15px;border-radius:20px;font-weight:bold;text-decoration:none}
-.article-card a:hover{text-decoration:underline}
-.site-links{margin-top:30px;background:white;padding:22px;border-radius:10px}
-.site-links a{color:#0875ad;text-decoration:none}
-.contact-strip{background:#dceeff;color:#073d70;text-align:center;padding:22px;border-radius:15px;margin-top:28px}
-footer{background:#174b70;color:white;text-align:center;padding:25px 15px;margin-top:35px}
+.action-buttons a:hover{filter:brightness(1.08)}
+
+.container{
+max-width:1150px;
+margin:35px auto;
+padding:0 20px
+}
+.intro{
+background:white;
+padding:25px;
+border-radius:15px;
+margin-bottom:38px;
+border:1px solid #e6edf5;
+box-shadow:0 5px 20px #12345609
+}
+.intro h2{
+color:#074b83;
+margin:0 0 10px;
+font-size:24px
+}
+.intro p{color:#536575;margin:7px 0}
+
+.section-heading{
+text-align:center;
+margin:38px 0 22px
+}
+.section-heading h2{
+color:#074b83;
+font-size:27px;
+margin:0 0 5px
+}
+.section-heading p{
+color:#68798b;
+margin:0;
+font-size:14px
+}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:14px;
+margin-bottom:42px
+}
+.category-grid a{
+background:white;
+color:#07569a;
+border:1px solid #dce9f5;
+border-radius:13px;
+padding:17px 10px;
+text-align:center;
+font-weight:bold;
+box-shadow:0 4px 13px #163b5c08;
+transition:.2s
+}
+.category-grid a:hover{
+transform:translateY(-3px);
+border-color:#80bce0;
+background:#fafdff
+}
+.category-grid span{
+display:block;
+font-size:27px;
+margin-bottom:5px
+}
+
+.articles{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:18px
+}
+.article-card{
+background:white;
+padding:23px;
+border-radius:15px;
+border:1px solid #e2eaf2;
+box-shadow:0 5px 18px #0037640a;
+transition:.2s;
+display:flex;
+flex-direction:column
+}
+.article-card:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 25px #00376416
+}
+.article-card h2{
+font-size:21px;
+color:#17658a;
+margin:0 0 9px
+}
+.article-card p{
+color:#536575;
+font-size:14px;
+margin:0 0 18px
+}
+.article-card a{
+display:inline-block;
+align-self:flex-start;
+margin-top:auto;
+background:#07569a;
+color:white;
+padding:8px 17px;
+border-radius:22px;
+font-size:13px;
+font-weight:bold
+}
+.article-card a:hover{background:#087db8}
+
+.site-links{
+margin-top:38px;
+background:white;
+padding:25px;
+border-radius:15px;
+border:1px solid #e4edf5
+}
+.site-links h2{color:#074b83;margin:0 0 10px}
+.site-links p{color:#536575}
+.site-links ul{padding-right:22px}
+.site-links li{margin:7px 0}
+.site-links a{color:#0875ad;font-weight:bold}
+.site-links a:hover{text-decoration:underline}
+
+.contact-strip{
+background:linear-gradient(120deg,#073b70,#087bb5);
+color:white;
+text-align:center;
+padding:35px 20px;
+border-radius:17px;
+margin-top:35px
+}
+.contact-strip h2{margin:0 0 8px;font-size:25px}
+.contact-strip p{margin:0 0 18px;color:#e4f2ff}
+.contact-buttons{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap
+}
+.contact-buttons a{
+display:inline-block;
+padding:10px 22px;
+border-radius:25px;
+font-weight:bold;
+background:white;
+color:#07518a
+}
+.contact-buttons .whatsapp-link{
+background:#159b4b;
+color:white
+}
+
+footer{
+background:#062e55;
+color:white;
+text-align:center;
+padding:25px 15px;
+margin-top:40px;
+font-size:13px
+}
+footer p{margin:5px}
 footer a{color:white;text-decoration:underline}
-@media(max-width:600px){
+
+@media(max-width:750px){
 .topbar{justify-content:center;text-align:center}
-.main-nav{gap:15px}
-.hero{min-height:420px;padding:20px 12px;background-position:35% center}
-.hero-content{background:rgba(0,45,90,.65);padding:15px;border-radius:14px}
-.hero-content h2{font-size:27px}
-.hero-phone{font-size:21px}
-.container{padding:14px}
-.category-grid{grid-template-columns:repeat(2,1fr)}
+.topbar strong{font-size:17px}
+.main-nav{gap:13px 18px}
+.main-nav>a,.main-nav summary{font-size:13px}
+.hero{
+min-height:420px;
+padding:25px 15px;
+background-position:35% center;
+justify-content:center
+}
+.hero-content{
+background:rgba(0,45,90,.72);
+padding:20px 14px;
+border-radius:15px;
+width:100%
+}
+.hero-content h1{font-size:27px}
+.hero-content p{font-size:14px}
+.hero-phone{font-size:22px}
+.container{padding:0 14px;margin:25px auto}
+.intro{padding:19px}
+.intro h2{font-size:21px}
+.section-heading h2{font-size:23px}
+.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.category-grid a{padding:13px 6px;font-size:13px}
 .articles{grid-template-columns:1fr}
-}</style>
+.article-card{padding:20px}
+.site-links{padding:20px}
+.contact-strip{padding:28px 15px}
+}
+</style>
 </head>
 
 <body>
 
 <header class="topbar">
 <strong>المتحدة لصيانة الأجهزة المنزلية</strong>
-<span>خبرة ونصائح للعناية بأجهزتك</span>
+<span>مقالات ونصائح للعناية بأجهزتك</span>
+<a href="tel:01016850585">01016850585</a>
 </header>
 
+<div class="nav-wrap">
 <nav class="main-nav">
+
 <a href="./">الرئيسية</a>
+
 <details>
 <summary>أقسام المقالات ▼</summary>
+<div class="dropdown">
 <a href="#washer">صيانة الغسالات</a>
 <a href="#refrigerator">صيانة الثلاجات</a>
 <a href="#deep-freezer">صيانة الديب فريزر</a>
@@ -75,23 +368,33 @@ footer a{color:white;text-decoration:underline}
 <a href="#dryer">مجفف الملابس</a>
 <a href="#water-heater">السخانات الفوري</a>
 <a href="#air-conditioner">التكييفات</a>
-</details>
-<details>
+</div>
 </details>
 
-<a href="governorates.html">صيانة المحافظات</a>
+<a href="governorates.html">دليل المحافظات</a>
 
 <details>
-<summary>خدماتنا ▼</summary>>
+<summary>خدماتنا ▼</summary>
+<div class="dropdown">
 <a href="https://www.almot7da.com/">الموقع الرئيسي</a>
+<a href="https://www.almot7da.com/services/">خدمات الصيانة</a>
 <a href="https://www.almot7da.com/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7/">اتصل بنا</a>
+</div>
+</details>
+
+<a href="#contact">تواصل معنا</a>
+
 </nav>
+</div>
 
 <section class="hero">
 <div class="hero-content">
-<h2>المتحدة لصيانة الأجهزة المنزلية</h2>
-<p>مقالات ونصائح عملية للحفاظ على أجهزتك وتقليل الأعطال</p>
+<span class="hero-label">مرحبًا بك في مدونة المتحدة</span>
+<h1>المتحدة لصيانة الأجهزة المنزلية</h1>
+<p>مقالات إرشادية ونصائح عملية تساعدك على العناية بأجهزتك والتعرف على الأعطال وطرق الوقاية منها.</p>
+
 <a class="hero-phone" href="tel:01016850585">01016850585</a>
+
 <div class="action-buttons">
 <a class="call-btn" href="tel:01016850585">اتصل الآن</a>
 <a class="whatsapp-btn" href="https://wa.me/201016850585" target="_blank" rel="noopener">تواصل عبر واتساب</a>
@@ -102,61 +405,93 @@ footer a{color:white;text-decoration:underline}
 <main class="container">
 
 <section class="intro">
-<h2>دليل صيانة الأجهزة المنزلية</h2>
-<p>مرحبًا بك في مدونة مقالات المتحدة. نقدم مجموعة من المقالات الإرشادية التي تساعدك على فهم طرق العناية بالأجهزة المنزلية، والتعرف على أسباب الأعطال الشائعة، واتباع خطوات الصيانة الوقائية وفق تعليمات التشغيل الخاصة بكل جهاز.</p>
-<p>تصفح المقالات التالية للاستفادة من النصائح الخاصة بالغسالات والثلاجات والديب فريزر وغسالات الأطباق.</p>
+<h2>دليل صيانة الأجهزة المنزلية من المتحدة</h2>
+<p>
+مرحبًا بك في مدونة مقالات المتحدة. نقدم مجموعة من المقالات الإرشادية
+التي تساعدك على فهم طرق العناية بالأجهزة المنزلية، والتعرف على أسباب
+الأعطال الشائعة، واتباع خطوات الصيانة الوقائية وفق تعليمات التشغيل الخاصة بكل جهاز.
+</p>
+<p>
+اختر نوع الجهاز للوصول إلى المقال المناسب، واستفد من المعلومات والنصائح
+العملية للحفاظ على كفاءة أجهزتك.
+</p>
 </section>
 
-<section class="articles">
+<section>
+<div class="section-heading">
+<h2>تصفح المقالات حسب نوع الجهاز</h2>
+<p>اختر القسم الذي تريد قراءة موضوعاته</p>
+</div>
+
+<div class="category-grid">
+<a href="#washer"><span>🧺</span>صيانة الغسالات</a>
+<a href="#refrigerator"><span>❄️</span>صيانة الثلاجات</a>
+<a href="#deep-freezer"><span>🧊</span>صيانة الديب فريزر</a>
+<a href="#dishwasher"><span>🍽️</span>غسالات الأطباق</a>
+<a href="#gas-stove"><span>🔥</span>البوتاجازات</a>
+<a href="#dryer"><span>👕</span>مجفف الملابس</a>
+<a href="#water-heater"><span>🚿</span>السخانات الفوري</a>
+<a href="#air-conditioner"><span>🌬️</span>التكييفات</a>
+</div>
+</section>
+
+<section>
+<div class="section-heading">
+<h2>مقالات صيانة الأجهزة المنزلية</h2>
+<p>اقرأ النصائح والإرشادات الخاصة بكل جهاز</p>
+</div>
+
+<div class="articles">
 
 <article class="article-card" id="washer">
 <h2>صيانة الغسالات</h2>
 <p>16 نصيحة عملية لصيانة الغسالة وحمايتها من الأعطال المتكررة، مع إرشادات لتنظيف الحلة والفلتر والحفاظ على كفاءة التشغيل.</p>
-<a href="washer-maintenance-tips.html">اقرأ مقال صيانة الغسالات</a>
+<a href="washer-maintenance-tips.html">اقرأ مقال صيانة الغسالات ←</a>
 </article>
 
 <article class="article-card" id="refrigerator">
 <h2>صيانة الثلاجات</h2>
 <p>20 نصيحة احترافية لصيانة الثلاجة والحفاظ على كفاءة التبريد، مع التعرف على أسباب ضعف التبريد وتراكم الثلج.</p>
-<a href="refrigerator-maintenance-tips.html">اقرأ مقال صيانة الثلاجات</a>
+<a href="refrigerator-maintenance-tips.html">اقرأ مقال صيانة الثلاجات ←</a>
 </article>
 
 <article class="article-card" id="deep-freezer">
 <h2>صيانة الديب فريزر</h2>
 <p>20 نصيحة مهمة لصيانة الديب فريزر والحفاظ على قوة التجميد وتقليل استهلاك الكهرباء والعناية بالأجزاء الأساسية.</p>
-<a href="deep-freezer-maintenance-tips.html">اقرأ مقال صيانة الديب فريزر</a>
+<a href="deep-freezer-maintenance-tips.html">اقرأ مقال صيانة الديب فريزر ←</a>
 </article>
 
 <article class="article-card" id="dishwasher">
 <h2>صيانة غسالات الأطباق</h2>
 <p>18 نصيحة احترافية لصيانة غسالة الأطباق والحفاظ على كفاءة التنظيف، مع إرشادات تنظيف الفلاتر وأذرع الرش وتقليل الأعطال.</p>
-<a href="dishwasher-maintenance-tips.html">اقرأ مقال صيانة غسالات الأطباق</a>
+<a href="dishwasher-maintenance-tips.html">اقرأ مقال صيانة غسالات الأطباق ←</a>
 </article>
 
 <article class="article-card" id="gas-stove">
 <h2>صيانة البوتاجازات</h2>
 <p>نصائح عملية لصيانة البوتاجازات والعناية بها والتعرف على الأعطال الشائعة والحفاظ على كفاءة التشغيل.</p>
-<a href="gas-stove-maintenance-tips.html">اقرأ مقال صيانة البوتاجازات</a>
+<a href="gas-stove-maintenance-tips.html">اقرأ مقال صيانة البوتاجازات ←</a>
 </article>
 
 <article class="article-card" id="dryer">
 <h2>صيانة مجفف الملابس</h2>
 <p>20 نصيحة عملية لصيانة مجفف الملابس وتنظيف فلتر الوبر والحفاظ على كفاءة التجفيف وتقليل الأعطال واستهلاك الكهرباء.</p>
-<a href="clothes-dryer-maintenance-tips.html">اقرأ مقال صيانة مجفف الملابس</a>
+<a href="clothes-dryer-maintenance-tips.html">اقرأ مقال صيانة مجفف الملابس ←</a>
 </article>
 
 <article class="article-card" id="water-heater">
 <h2>صيانة السخانات الفوري</h2>
 <p>20 نصيحة عملية لصيانة السخانات الفوري، والتعرف على الأعطال الشائعة وطرق العناية بالسخان والحفاظ على كفاءة التشغيل.</p>
-<a href="instant-water-heater-maintenance-tips.html">اقرأ مقال صيانة السخانات الفوري</a>
+<a href="instant-water-heater-maintenance-tips.html">اقرأ مقال صيانة السخانات الفوري ←</a>
 </article>
 
 <article class="article-card" id="air-conditioner">
 <h2>صيانة التكييفات</h2>
 <p>20 نصيحة عملية لصيانة التكييفات والحفاظ على كفاءة التبريد، مع إرشادات تنظيف الفلاتر والتعرف على أسباب ضعف التبريد وتسريب المياه والأعطال الشائعة.</p>
-<a href="air-conditioner-maintenance-tips.html">اقرأ مقال صيانة التكييفات</a>
+<a href="air-conditioner-maintenance-tips.html">اقرأ مقال صيانة التكييفات ←</a>
 </article>
 
+</div>
 </section>
 
 <section class="site-links">
@@ -165,8 +500,17 @@ footer a{color:white;text-decoration:underline}
 <ul>
 <li><a href="https://www.almot7da.com/">الرئيسية - المتحدة لصيانة الأجهزة المنزلية</a></li>
 <li><a href="https://www.almot7da.com/services/">خدمات صيانة الأجهزة المنزلية</a></li>
-<li><a href="https://www.almot7da.com/%d8%a7%d8%aa%d8%b5%d9%84-%d8%a8%d9%86%d8%a7/">اتصل بنا</a></li>
+<li><a href="https://www.almot7da.com/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7/">اتصل بنا</a></li>
 </ul>
+</section>
+
+<section class="contact-strip" id="contact">
+<h2>تواصل مع المتحدة لصيانة الأجهزة المنزلية</h2>
+<p>للاستفسار عن خدمات الصيانة وطرق التواصل، اتصل بنا أو راسلنا عبر واتساب.</p>
+<div class="contact-buttons">
+<a href="tel:01016850585">اتصل الآن 01016850585</a>
+<a class="whatsapp-link" href="https://wa.me/201016850585" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+</div>
 </section>
 
 </main>
