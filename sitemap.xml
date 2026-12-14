@@ -22,21 +22,23 @@
     <loc>https://almotahda-maintenance.github.io/almotahda-articles/dishwasher-maintenance-tips.html</loc>
   </url>
 
-<url>
-  <loc>https://almotahda-maintenance.github.io/almotahda-articles/gas-stove-maintenance-tips.html</loc>
-</url>
-  
-</urlset>
+  <url>
+    <loc>https://almotahda-maintenance.github.io/almotahda-articles/gas-stove-maintenance-tips.html</loc>
+  </url>
 
   <url>
     <loc>https://almotahda-maintenance.github.io/almotahda-articles/clothes-dryer-maintenance-tips.html</loc>
   </url>
-<url>
-  <loc>https://almotahda-maintenance.github.io/almotahda-articles/instant-water-heater-maintenance-tips.html</loc>
-</url>
-<url>
-  <loc>https://almotahda-maintenance.github.io/almotahda-articles/air-conditioner-maintenance-tips.html</loc>
-  <lastmod>2026-12-14</lastmod>
-  <changefreq>monthly</changefreq>
-  <priority>0.8</priority>
-</url>
+
+  <url>
+    <loc>https://almotahda-maintenance.github.io/almotahda-articles/instant-water-heater-maintenance-tips.html</loc>
+  </url>
+
+  <url>
+    <loc>https://almotahda-maintenance.github.io/almotahda-articles/air-conditioner-maintenance-tips.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
