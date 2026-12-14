@@ -6,122 +6,288 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>صيانة الأجهزة المنزلية في المحافظات | المتحدة</title>
-<meta name="description" content="دليل المتحدة لصيانة الأجهزة المنزلية في المحافظات. تعرف على أقسام صيانة الغسالات والثلاجات والديب فريزر والسخانات والتكييفات.">
+<meta name="description" content="دليل المتحدة لصيانة الأجهزة المنزلية في المحافظات. تصفح خدمات صيانة الغسالات والثلاجات والديب فريزر والسخانات والتكييفات وغيرها.">
+<meta name="theme-color" content="#082f55">
 
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
 margin:0;
 font-family:Tahoma,Arial,sans-serif;
-background:#f4f7fb;
-color:#263445;
-line-height:1.8
+background:#f3f7fc;
+color:#24364b;
+line-height:1.9
 }
 a{text-decoration:none}
 .topbar{
-background:#063b70;
-color:white;
-padding:12px 5%;
+background:#082f55;
+color:#fff;
+padding:10px 6%;
 display:flex;
 justify-content:space-between;
 align-items:center;
-flex-wrap:wrap;
-gap:10px
+gap:12px;
+flex-wrap:wrap
 }
-.topbar a{color:white}
-nav{
-background:white;
-padding:14px 5%;
-display:flex;
-gap:22px;
-flex-wrap:wrap;
-box-shadow:0 2px 8px #0000000d
-}
-nav a{color:#06477f;font-weight:bold}
-.hero{
-background:linear-gradient(120deg,#063b70,#0879bd);
-color:white;
-text-align:center;
-padding:55px 20px
-}
-.hero h1{font-size:32px;margin:0 0 12px}
-.hero p{max-width:750px;margin:0 auto 20px}
-.phone{
-display:inline-block;
-background:white;
-color:#06477f;
-padding:10px 25px;
-border-radius:30px;
-font-size:22px;
+.brand{
+font-size:19px;
 font-weight:bold
 }
+.topbar-contact{
+color:#fff;
+font-weight:bold;
+direction:ltr
+}
+.nav-wrap{
+background:#fff;
+box-shadow:0 3px 15px #102c4810;
+position:sticky;
+top:0;
+z-index:10
+}
+nav{
+max-width:1200px;
+margin:auto;
+padding:13px 20px;
+display:flex;
+align-items:center;
+gap:25px;
+flex-wrap:wrap
+}
+nav a{
+color:#174c79;
+font-size:14px;
+font-weight:bold
+}
+nav a:hover{color:#0795d1}
+.hero{
+position:relative;
+overflow:hidden;
+background:linear-gradient(125deg,#082f55 0%,#075b91 58%,#078ac0 100%);
+color:#fff;
+padding:75px 20px 85px;
+text-align:center
+}
+.hero:before,.hero:after{
+content:"";
+position:absolute;
+border:1px solid #ffffff20;
+border-radius:50%;
+width:320px;
+height:320px
+}
+.hero:before{top:-190px;right:-80px}
+.hero:after{bottom:-230px;left:-70px;width:400px;height:400px}
+.hero-content{
+position:relative;
+z-index:1;
+max-width:850px;
+margin:auto
+}
+.hero-tag{
+display:inline-block;
+background:#ffffff20;
+border:1px solid #ffffff35;
+padding:5px 18px;
+border-radius:30px;
+font-size:13px;
+margin-bottom:15px
+}
+.hero h1{
+font-size:36px;
+line-height:1.5;
+margin:0 0 15px
+}
+.hero p{
+max-width:720px;
+margin:0 auto 25px;
+color:#e6f4ff;
+font-size:17px
+}
+.hero-actions{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap
+}
+.btn{
+display:inline-block;
+padding:11px 24px;
+border-radius:9px;
+font-weight:bold;
+transition:.2s
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-white{background:#fff;color:#07518a}
+.btn-outline{border:1px solid #ffffffaa;color:#fff}
 .container{
-max-width:1150px;
-margin:30px auto;
-padding:0 18px
+max-width:1180px;
+margin:40px auto;
+padding:0 20px
 }
-.intro,.device-card,.info{
-background:white;
-border-radius:15px;
-padding:22px;
-margin-bottom:22px;
-box-shadow:0 4px 15px #1234560b
+.section-heading{
+text-align:center;
+margin-bottom:25px
 }
-h2{color:#07518d;margin-top:0}
+.section-heading h2{
+color:#0a426f;
+font-size:27px;
+margin:0 0 8px
+}
+.section-heading p{
+color:#65758a;
+margin:0
+}
+.intro{
+background:#fff;
+border-radius:17px;
+padding:25px 28px;
+border:1px solid #e7edf5;
+box-shadow:0 7px 25px #163b5c08;
+margin-bottom:45px
+}
+.intro h2{
+color:#0a426f;
+margin:0 0 10px;
+font-size:23px
+}
+.intro p{margin:7px 0;color:#536579}
 .device-grid{
 display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:18px
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:20px
 }
-.device-card h2{font-size:22px}
-.device-card p{color:#536273}
+.device-card{
+background:#fff;
+border:1px solid #e5edf5;
+border-radius:16px;
+padding:23px;
+display:flex;
+flex-direction:column;
+box-shadow:0 7px 22px #163b5c08;
+transition:.25s;
+min-height:225px
+}
+.device-card:hover{
+transform:translateY(-4px);
+border-color:#9bcce9;
+box-shadow:0 12px 28px #163b5c13
+}
+.card-top{
+display:flex;
+align-items:center;
+gap:13px;
+margin-bottom:10px
+}
+.device-icon{
+width:52px;
+height:52px;
+flex-shrink:0;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#eaf5fc;
+border-radius:13px;
+font-size:27px
+}
+.device-card h3{
+color:#104c7b;
+font-size:19px;
+margin:0
+}
+.device-card p{
+color:#647386;
+font-size:14px;
+margin:5px 0 17px
+}
 .read-link{
 display:inline-block;
-background:#0877b9;
-color:white;
-padding:8px 18px;
+align-self:flex-start;
+margin-top:auto;
+background:#087db8;
+color:#fff;
+padding:9px 17px;
 border-radius:8px;
+font-size:14px;
 font-weight:bold
 }
-.note{
-background:#eef6fc;
-border-right:4px solid #0877b9;
-padding:12px 15px;
-border-radius:8px;
-margin-top:14px
+.read-link:hover{background:#07598b}
+.benefits{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin:45px 0
 }
-.contact{
-background:#063b70;
-color:white;
-text-align:center;
-padding:30px 15px;
-border-radius:15px
-}
-.contact h2{color:white}
-.contact a{
-display:inline-block;
-margin:7px;
-padding:10px 20px;
-border-radius:25px;
-background:white;
-color:#06477f;
-font-weight:bold
-}
-footer{
-background:#052e55;
-color:white;
-text-align:center;
+.benefit{
+background:#fff;
+border:1px solid #e6edf5;
+border-radius:13px;
 padding:20px;
-margin-top:35px
+text-align:center
 }
-footer a{color:white}
-@media(max-width:650px){
+.benefit strong{
+display:block;
+color:#104c7b;
+margin-bottom:5px
+}
+.benefit p{
+font-size:13px;
+color:#68798b;
+margin:0
+}
+.regions{
+background:#eaf4fb;
+border:1px solid #d8eaf7;
+border-radius:17px;
+padding:28px;
+text-align:center;
+margin-bottom:40px
+}
+.regions h2{color:#0a426f;margin:0 0 10px}
+.regions p{color:#536b80;margin:0}
+.contact{
+background:linear-gradient(120deg,#082f55,#086da7);
+color:#fff;
+text-align:center;
+padding:38px 20px;
+border-radius:18px;
+margin-bottom:40px
+}
+.contact h2{margin:0 0 8px;font-size:25px}
+.contact p{margin:0 0 20px;color:#e0f1fc}
+.contact-actions{
+display:flex;
+justify-content:center;
+gap:12px;
+flex-wrap:wrap
+}
+.contact .btn-white{background:#fff;color:#07518a}
+.contact .btn-whatsapp{background:#20a765;color:#fff}
+footer{
+background:#062744;
+color:#dceaf5;
+text-align:center;
+padding:25px 15px;
+font-size:13px
+}
+footer a{color:#fff;font-weight:bold}
+@media(max-width:700px){
 .topbar{justify-content:center;text-align:center}
-nav{gap:12px;justify-content:center}
-.hero{padding:38px 15px}
-.hero h1{font-size:25px}
-.device-grid{grid-template-columns:1fr}
-.container{padding:0 13px}
+.brand{font-size:16px}
+nav{justify-content:center;gap:12px 19px}
+nav a{font-size:13px}
+.hero{padding:52px 17px 60px}
+.hero h1{font-size:26px}
+.hero p{font-size:15px}
+.container{margin:27px auto;padding:0 14px}
+.section-heading h2{font-size:23px}
+.device-grid{grid-template-columns:1fr;gap:14px}
+.device-card{min-height:0;padding:19px}
+.benefits{grid-template-columns:1fr;gap:12px;margin:30px 0}
+.intro{padding:20px}
+.regions{padding:22px 17px}
+.contact{padding:30px 16px}
 }
 </style>
 </head>
@@ -129,119 +295,170 @@ nav{gap:12px;justify-content:center}
 <body>
 
 <div class="topbar">
-<strong>المتحدة لصيانة الأجهزة المنزلية</strong>
-<a href="tel:01016850585">01016850585</a>
+<div class="brand">المتحدة لصيانة الأجهزة المنزلية</div>
+<a class="topbar-contact" href="tel:01016850585">01016850585</a>
 </div>
 
+<div class="nav-wrap">
 <nav>
 <a href="index.html">الرئيسية</a>
-<a href="#devices">أقسام الصيانة</a>
+<a href="#devices">أقسام الأجهزة</a>
+<a href="#regions">المحافظات والمناطق</a>
 <a href="https://www.almot7da.com/services/">خدماتنا</a>
 <a href="https://www.almot7da.com/">الموقع الرئيسي</a>
+<a href="#contact">اتصل بنا</a>
 </nav>
+</div>
 
 <header class="hero">
+<div class="hero-content">
+<span class="hero-tag">دليل المتحدة للأجهزة المنزلية</span>
 <h1>صيانة الأجهزة المنزلية في المحافظات</h1>
 <p>
-دليل مقالات المتحدة للوصول إلى موضوعات صيانة الأجهزة المنزلية
-حسب نوع الجهاز والمحافظة والمنطقة.
+اكتشف أقسام صيانة الأجهزة المنزلية، وانتقل بسهولة إلى خدمات الغسالات
+والثلاجات والديب فريزر والسخانات والتكييفات وغيرها.
 </p>
-<a class="phone" href="tel:01016850585">01016850585</a>
+<div class="hero-actions">
+<a class="btn btn-white" href="#devices">استكشف أقسام الصيانة</a>
+<a class="btn btn-outline" href="tel:01016850585">اتصل بالمتحدة</a>
+</div>
+</div>
 </header>
 
 <main class="container">
 
 <section class="intro">
-<h2>دليل صيانة المتحدة للمحافظات</h2>
+<h2>دليل المتحدة لصيانة الأجهزة المنزلية</h2>
 <p>
-تضم هذه الصفحة دليلًا منظمًا لأقسام صيانة الأجهزة المنزلية،
-ويمكن من خلالها الوصول إلى مقالات العناية بالأجهزة والإرشادات
-الفنية، مع إضافة روابط صفحات المحافظات والمناطق تباعًا.
+أنشأنا هذا الدليل لتنظيم خدمات ومقالات صيانة الأجهزة المنزلية
+وتسهيل الوصول إلى القسم المناسب حسب نوع الجهاز.
 </p>
 <p>
-نعمل على تنظيم المحتوى ليسهل على الزائر الوصول إلى القسم
-المناسب لجهازه والمنطقة التي يبحث عنها.
+يمكنك اختيار الجهاز الذي تبحث عنه والانتقال إلى صفحة الخدمة المرتبطة به
+على الموقع الرئيسي للمتحدة.
 </p>
 </section>
 
 <section id="devices">
+<div class="section-heading">
 <h2>اختر نوع الجهاز</h2>
+<p>انتقل مباشرة إلى قسم الصيانة المناسب لجهازك</p>
+</div>
 
 <div class="device-grid">
 
 <article class="device-card">
-<h2>صيانة الغسالات في المحافظات</h2>
-<p>إرشادات العناية بالغسالات والتعرف على الأعطال المتكررة وطرق الوقاية منها.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-الغسالات/">انتقل إلى صيانة الغسالات</a>
+<div class="card-top">
+<div class="device-icon">🧺</div>
+<h3>صيانة الغسالات في المحافظات</h3>
+</div>
+<p>تعرف على خدمات صيانة الغسالات ومشكلات التشغيل والعصر والتصريف.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-الغسالات/">انتقل إلى صيانة الغسالات ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة الثلاجات في المحافظات</h2>
-<p>نصائح الحفاظ على التبريد وتنظيف الثلاجة والتعامل مع المشكلات الشائعة.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-الثلاجات/">انتقل إلى صيانة الثلاجات</a>
+<div class="card-top">
+<div class="device-icon">❄️</div>
+<h3>صيانة الثلاجات في المحافظات</h3>
+</div>
+<p>معلومات عن صيانة الثلاجات ومشكلات التبريد والتجميد والأعطال الشائعة.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-الثلاجات/">انتقل إلى صيانة الثلاجات ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة الديب فريزر في المحافظات</h2>
-<p>إرشادات الحفاظ على كفاءة التجميد وتقليل الأعطال واستهلاك الكهرباء.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-الديب-فريزر/">انتقل إلى صيانة الديب فريزر</a>
+<div class="card-top">
+<div class="device-icon">🧊</div>
+<h3>صيانة الديب فريزر في المحافظات</h3>
+</div>
+<p>تعرف على خدمات الديب فريزر ومشكلات التجميد والحفاظ على كفاءة الجهاز.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-الديب-فريزر/">انتقل إلى صيانة الديب فريزر ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة غسالات الأطباق في المحافظات</h2>
-<p>نصائح تنظيف الفلاتر وأذرع الرش والحفاظ على كفاءة التنظيف.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-غسالة-اطباق/">انتقل إلى صيانة غسالات الأطباق</a>
+<div class="card-top">
+<div class="device-icon">🍽️</div>
+<h3>صيانة غسالات الأطباق في المحافظات</h3>
+</div>
+<p>إرشادات وخدمات صيانة غسالات الأطباق ومشكلات التنظيف وتصريف المياه.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-غسالة-اطباق/">انتقل إلى صيانة غسالات الأطباق ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة البوتاجازات في المحافظات</h2>
-<p>معلومات عن العناية بالبوتاجاز ومتابعة المشكلات الشائعة بأمان.</p>
-<a class="read-link" href="https://www.almot7da.com/services/اصلاح-اعطال-البوتوجاز/">انتقل إلى صيانة البوتاجازات</a>
+<div class="card-top">
+<div class="device-icon">🔥</div>
+<h3>صيانة البوتاجازات في المحافظات</h3>
+</div>
+<p>تعرف على خدمات صيانة البوتاجازات ومتابعة الأعطال ومشكلات التشغيل.</p>
+<a class="read-link" href="https://www.almot7da.com/services/اصلاح-اعطال-البوتوجاز/">انتقل إلى صيانة البوتاجازات ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة مجففات الملابس في المحافظات</h2>
-<p>إرشادات تنظيف فلتر الوبر وتحسين كفاءة التجفيف.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-مجفف-ملابس/">انتقل إلى صيانة المجففات</a>
+<div class="card-top">
+<div class="device-icon">👕</div>
+<h3>صيانة مجففات الملابس في المحافظات</h3>
+</div>
+<p>معلومات عن صيانة المجففات ومشكلات التجفيف وارتفاع وقت التشغيل.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-مجفف-ملابس/">انتقل إلى صيانة المجففات ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة السخانات الفوري في المحافظات</h2>
-<p>نصائح الاستخدام والعناية بالسخانات الفوري والتعرف على الأعطال الشائعة.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-سخانات-فوري/">انتقل إلى صيانة السخانات</a>
+<div class="card-top">
+<div class="device-icon">🚿</div>
+<h3>صيانة السخانات الفوري في المحافظات</h3>
+</div>
+<p>تعرف على خدمات السخانات الفوري ومشكلات التسخين والتشغيل.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-سخانات-فوري/">انتقل إلى صيانة السخانات ←</a>
 </article>
 
 <article class="device-card">
-<h2>صيانة التكييفات في المحافظات</h2>
-<p>إرشادات تنظيف الفلاتر والعناية بالتكييف والحفاظ على كفاءة التبريد.</p>
-<a class="read-link" href="https://www.almot7da.com/services/صيانة-تكييفات/">انتقل إلى صيانة التكييفات</a>
+<div class="card-top">
+<div class="device-icon">🌬️</div>
+<h3>صيانة التكييفات في المحافظات</h3>
+</div>
+<p>معلومات عن صيانة التكييفات ومشكلات التبريد وتنظيف الفلاتر.</p>
+<a class="read-link" href="https://www.almot7da.com/services/صيانة-تكييفات/">انتقل إلى صيانة التكييفات ←</a>
 </article>
 
 </div>
 </section>
 
-<section class="info">
-<h2>الوصول إلى مقالات المحافظة والمنطقة</h2>
+<section class="benefits">
+<div class="benefit">
+<strong>دليل منظم</strong>
+<p>أقسام واضحة لتسهيل الوصول إلى نوع الخدمة المطلوبة.</p>
+</div>
+<div class="benefit">
+<strong>روابط مباشرة</strong>
+<p>انتقال إلى صفحات الخدمات على الموقع الرئيسي.</p>
+</div>
+<div class="benefit">
+<strong>تصفح سهل</strong>
+<p>تصميم مناسب للهواتف وأجهزة الكمبيوتر.</p>
+</div>
+</section>
+
+<section class="regions" id="regions">
+<h2>دليل المحافظات والمناطق</h2>
 <p>
-سيتم تنظيم المقالات الجديدة حسب الجهاز أولًا، ثم المحافظة
-والمدينة أو المنطقة، بحيث يصل الزائر إلى الصفحة التي تتناول
-الخدمة التي يبحث عنها دون تشتت.
+سيتم تنظيم روابط صفحات الصيانة المحلية حسب الجهاز والمحافظة والمنطقة،
+مع توجيه الزائر إلى صفحات الخدمة المنشورة بالفعل على موقع المتحدة.
 </p>
 </section>
 
-<section class="contact">
+<section class="contact" id="contact">
 <h2>تواصل مع المتحدة لصيانة الأجهزة المنزلية</h2>
-<p>للاستفسار عن خدمات الصيانة وطرق التواصل:</p>
-<a href="tel:01016850585">اتصل الآن</a>
-<a href="https://wa.me/201016850585">تواصل عبر واتساب</a>
+<p>للاستفسار عن خدمات الصيانة، يمكنك الاتصال أو التواصل عبر واتساب.</p>
+<div class="contact-actions">
+<a class="btn btn-white" href="tel:01016850585">اتصل الآن 01016850585</a>
+<a class="btn btn-whatsapp" href="https://wa.me/201016850585" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+</div>
 </section>
 
 </main>
 
 <footer>
-جميع الحقوق محفوظة لمقالات المتحدة لصيانة الأجهزة المنزلية
-<br>
-<a href="https://www.almot7da.com/">الموقع الرئيسي للمتحدة</a>
+<p>جميع الحقوق محفوظة لمقالات المتحدة لصيانة الأجهزة المنزلية</p>
+<a href="https://www.almot7da.com/">زيارة الموقع الرئيسي للمتحدة</a>
 </footer>
 
 </body>
