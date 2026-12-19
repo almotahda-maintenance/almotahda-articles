@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موسوعة الأكواد والأعطال في الأجهزة المنزلية | المتحدة</title>
+  <meta name="description" content="موسوعة شاملة لأكواد وأعطال الغسالات والثلاجات والديب فريزر وغسالات الأطباق ومجفف الملابس والتكييفات والسخانات الفوري مع الربط بالماركات وطلب الصيانة.">
+  <link rel="canonical" href="https://almotahda-maintenance.github.io/almotahda-articles/error-codes.html">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --navy: #062e55;
+      --blue: #07569a;
+      --brand: #2d5a47;
+      --brand-soft: #eef4f1;
+      --bg: #f3f7fb;
+      --card: #ffffff;
+      --ink: #1b2420;
+      --muted: #526159;
+      --line: #dbe5ee;
+      --wa: #159b4b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    a { text-decoration: none; }
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; }
+    .topbar a { color: #fff; font-weight: 700; }
+    .wrap { max-width: 1140px; margin: 22px auto; padding: 0 18px; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 18px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 27px; }
+    .hero p { margin: 0 0 14px; color: #e8f3ff; font-size: 14px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 13px;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn-gold { background: #ffcf19; color: var(--navy); }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-light { background: #fff; color: var(--navy); }
+    .btn-soft { background: var(--brand-soft); color: var(--brand); border: 1px solid #c6dbd0; }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 18px;
+      position: sticky;
+      top: 8px;
+      z-index: 15;
+    }
+    .f-btn {
+      background: #f1f5f9;
+      color: var(--navy);
+      border: 1px solid var(--line);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .f-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head h2 { margin: 0; font-size: 20px; color: var(--navy); }
+    .tag-device {
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .codes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 12px;
+    }
+    .code-block {
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 13px;
+      background: #fcfdff;
+    }
+    .code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .code-num {
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--navy);
+      background: #e8f2fc;
+      padding: 2px 9px;
+      border-radius: 7px;
+      direction: ltr;
+    }
+    .code-type {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--brand);
+      background: var(--brand-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .code-block p { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+    .code-actions { display: flex; gap: 8px; flex-wrap: wrap; font-size: 12px; font-weight: 700; }
+    .code-actions a { color: var(--blue); }
+
+    .brands-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .brands-strip a {
+      background: #f4f7fa;
+      border: 1px solid var(--line);
+      color: var(--navy);
+      padding: 6px 11px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .brands-strip a:hover { border-color: var(--brand); background: var(--brand-soft); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="./">المتحدة لصيانة الأجهزة المنزلية</a>
+    <nav>
+      <a href="./">الرئيسية</a>
+      <a href="brands.html">دليل الماركات</a>
+      <a href="request-service.html">طلب صيانة منزلية</a>
+      <a href="error-codes.html">موسوعة الأكواد</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>موسوعة الأكواد والأعطال في الأجهزة المنزلية</h1>
+      <p>دليل عملي مصنّف حسب نوع الجهاز (غسالات، ثلاجات، ديب فريزر، غسالات أطباق، مجفف ملابس، تكييفات، سخانات فوري) • فحص منزلي دون نقل • كشف 250 جنيه • ضمان 6 شهور • 9 ص – 11 م</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="request-service.html">طلب صيانة منزلية</a>
+        <a class="btn btn-light" href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener">طلب الخدمة (الرئيسية)</a>
+        <a class="btn btn-light" href="brands.html">دليل الماركات</a>
+        <a class="btn btn-wa" href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب: 01016850585</a>
+        <a class="btn btn-light" href="tel:01016850585">اتصال</a>
+      </div>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="تصفية حسب الجهاز">
+      <button class="f-btn active" data-filter="all">الكل</button>
+      <button class="f-btn" data-filter="washer">الغسالات</button>
+      <button class="f-btn" data-filter="fridge">الثلاجات</button>
+      <button class="f-btn" data-filter="freezer">الديب فريزر</button>
+      <button class="f-btn" data-filter="dishwasher">غسالات الأطباق</button>
+      <button class="f-btn" data-filter="dryer">مجفف الملابس</button>
+      <button class="f-btn" data-filter="ac">التكييفات</button>
+      <button class="f-btn" data-filter="heater">السخانات الفوري</button>
+    </div>
+
+    <!-- 1. الغسالات -->
+    <section class="section-card" data-device="washer">
+      <div class="section-head">
+        <h2>أعطال وأكواد الغسالات</h2>
+        <span class="tag-device">أعطال غسالة</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">OE / ND / 5E / E21</span><span class="code-type">أعطال غسالة</span></div>
+          <p>مشكلة في طرد أو تصريف المياه؛ انسداد فلتر الصرف أو خرطوم الطرد أو تلف طلمبة الصرف.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://www.almot7da.com/services/%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%ba%d8%b3%d8%a7%d9%84%d8%a7%d8%aa/" target="_blank" rel="noopener">صفحة الغسالات</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">IE / 4E / E10</span><span class="code-type">أعطال غسالة</span></div>
+          <p>تأخر أو انقطاع سحب المياه؛ راجع ضغط الشبكة، صمام الدخول، أو حساس منسوب المياه.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">dE / UE / E40</span><span class="code-type">أعطال غسالة</span></div>
+          <p>خلل في قفل الباب أو عدم اتزان الحمولة أثناء العصر؛ أعد توزيع الملابس أو افحص الكالون.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">tE / HE / E60</span><span class="code-type">أعطال غسالة</span></div>
+          <p>مشكلة في تسخين المياه أو حساس الحرارة (NTC) أو هيتر الغسالة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. الثلاجات -->
+    <section class="section-card" data-device="fridge">
+      <div class="section-head">
+        <h2>أعطال وأكواد الثلاجات</h2>
+        <span class="tag-device">أعطال ثلاجة</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">rd / rE / 22E</span><span class="code-type">أعطال ثلاجة</span></div>
+          <p>خلل في حساس حرارة الكابينة أو مروحة التوزيع؛ يظهر كضعف تبريد في الرفوف.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://www.almot7da.com/services/%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ac%d8%a7%d8%aa/" target="_blank" rel="noopener">صفحة الثلاجات</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">dF / dS / 21E</span><span class="code-type">أعطال ثلاجة</span></div>
+          <p>مشكلة في دورة إذابة الصقيع (Defrost)؛ تراكم ثلج كثيف على المبخر يقلل التبريد.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">CF / FF</span><span class="code-type">أعطال ثلاجة</span></div>
+          <p>عطل في مروحة الفريزر أو انسداد مجرى الهواء البارد؛ صوت غير معتاد أو ارتفاع حرارة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">88 / Er CO</span><span class="code-type">أعطال ثلاجة</span></div>
+          <p>فقدان اتصال بين لوحة العرض والكارتة الرئيسية أو تذبذب الجهد الكهربائي.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. الديب فريزر -->
+    <section class="section-card" data-device="freezer">
+      <div class="section-head">
+        <h2>أعطال وأكواد الديب فريزر</h2>
+        <span class="tag-device">أعطال ديب فريزر</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">HI / ALARM</span><span class="code-type">أعطال ديب فريزر</span></div>
+          <p>ارتفاع حرارة التجميد؛ تحقق من إحكام جوان الباب، عدم انسداد الأدراج، وسلامة المروحة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://www.almot7da.com/services/%d8%b5%d9%8a%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%af%d9%8a%d8%a8-%d9%81%d8%b1%d9%8a%d8%b2%d8%b1/" target="_blank" rel="noopener">صفحة الديب فريزر</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">dE / SF</span><span class="code-type">أعطال ديب فريزر</span></div>
+          <p>عطل حساس التجميد أو سخان الإذابة؛ يسبب تذبذب البرودة أو تكوّن طبقات ثلج.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">EC / COMP</span><span class="code-type">أعطال ديب فريزر</span></div>
+          <p>مشكلة في دائرة تشغيل الضاغط أو ريليه/أوفرلود الحماية؛ توقف التجميد المستمر.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. غسالات الأطباق -->
+    <section class="section-card" data-device="dishwasher">
+      <div class="section-head">
+        <h2>أعطال وأكواد غسالات الأطباق</h2>
+        <span class="tag-device">أعطال غسالة أطباق</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">i20 / E4 / OE</span><span class="code-type">أعطال غسالة أطباق</span></div>
+          <p>عدم تصريف المياه بعد الدورة؛ نظّف الفلتر السفلي وتأكد من خلو طلمبة الطرد.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">i10 / E1 / IE</span><span class="code-type">أعطال غسالة أطباق</span></div>
+          <p>تأخر دخول المياه؛ افحص محبس التغذية وخرطوم الدخول وصمام السحب.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">i60 / E6 / HE</span><span class="code-type">أعطال غسالة أطباق</span></div>
+          <p>عدم تسخين المياه أو ضعف التجفيف؛ راجع سخان المياه وحساس الحرارة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. مجفف الملابس -->
+    <section class="section-card" data-device="dryer">
+      <div class="section-head">
+        <h2>أعطال وأكواد مجفف الملابس</h2>
+        <span class="tag-device">أعطال مجفف ملابس</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">AF / d90 / tS</span><span class="code-type">أعطال مجفف ملابس</span></div>
+          <p>انسداد مسار الهواء أو تراكم الوبر؛ يطيل زمن التجفيف ويرفع حرارة الجهاز.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">FE / tE / hE</span><span class="code-type">أعطال مجفف ملابس</span></div>
+          <p>خلل في حساس الحرارة أو دائرة التسخين؛ توقف التجفيف الساخن فجأة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">bE / dr</span><span class="code-type">أعطال مجفف ملابس</span></div>
+          <p>مشكلة في دوران الحلة أو حساس الباب؛ عدم بدء برنامج التجفيف.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. التكييفات -->
+    <section class="section-card" data-device="ac">
+      <div class="section-head">
+        <h2>أعطال وأكواد التكييفات</h2>
+        <span class="tag-device">أعطال تكييف</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E1 / E2 / CH01</span><span class="code-type">أعطال تكييف</span></div>
+          <p>خلل في حساس درجة حرارة الغرفة أو الكويل الداخلي؛ ضعف استجابة التبريد.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E4 / E5 / CH05</span><span class="code-type">أعطال تكييف</span></div>
+          <p>مشكلة اتصال بين الوحدة الداخلية والخارجية أو حماية الجهد/الكمبروسر.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E6 / P4</span><span class="code-type">أعطال تكييف</span></div>
+          <p>عطل موتور مروحة الوحدة الداخلية أو تراكم أتربة يسبب تنقيط مياه.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. السخانات الفوري -->
+    <section class="section-card" data-device="heater">
+      <div class="section-head">
+        <h2>أعطال وأكواد السخانات الفوري</h2>
+        <span class="tag-device">أعطال سخان فوري</span>
+      </div>
+      <div class="codes-grid">
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E1 / E2 / OH</span><span class="code-type">أعطال سخان فوري</span></div>
+          <p>ارتفاع حرارة التشغيل أو فصل الحماية الحرارية؛ غالبًا بسبب ضعف سريان المياه أو ترسبات.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E3 / FL</span><span class="code-type">أعطال سخان فوري</span></div>
+          <p>خلل في حساس التدفق (Flow Sensor)؛ عدم استشعار فتح المياه أو تذبذب السخونة.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="tel:01016850585">اتصال</a></div>
+        </article>
+        <article class="code-block">
+          <div class="code-top"><span class="code-num">E5 / IE</span><span class="code-type">أعطال سخان فوري</span></div>
+          <p>مشكلة في دائرة القدرة أو حساس الحرارة؛ يُنصح بفصل القاطع وطلب الفحص المنزلي.</p>
+          <div class="code-actions"><a href="request-service.html">اطلب فحص</a> • <a href="brands.html">الماركات</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ربط الماركات الشائعة -->
+    <section class="section-card">
+      <div class="section-head">
+        <h2>ربط الموسوعة بالماركات</h2>
+        <a class="btn btn-soft" href="brands.html">فتح دليل الماركات الكامل ←</a>
+      </div>
+      <p style="margin:0;font-size:13px;color:var(--muted);">الأكواد إرشادية وتختلف تفاصيلها حسب الموديل؛ اختر الماركة أو اطلب الفحص المنزلي:</p>
+      <div class="brands-strip">
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%AA%D9%88%D8%B4%D9%8A%D8%A8%D8%A7/" target="_blank" rel="noopener">توشيبا</a>
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC/" target="_blank" rel="noopener">سامسونج</a>
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84-%D8%AC%D9%8A/" target="_blank" rel="noopener">ال جي</a>
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%83%D8%B1%D9%8A%D8%A7%D8%B2%D9%8A/" target="_blank" rel="noopener">كريازي</a>
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%8A/" target="_blank" rel="noopener">زانوسي</a>
+        <a href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%
