@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب صيانة منزلية | المتحدة لصيانة الأجهزة المنزلية</title>
+  <meta name="description" content="احجز فحص وصيانة منزلية دون نقل مع المتحدة: كشف 250 جنيه، ضمان 6 شهور، مواعيد 9 ص – 11 م، أكواد أعطال، أسئلة شائعة، وربط مباشر بصفحة طلب الخدمة الرئيسية.">
+  <link rel="canonical" href="https://almotahda-maintenance.github.io/almotahda-articles/request-service.html">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --navy: #062e55;
+      --blue: #07569a;
+      --brand: #2d5a47;
+      --brand-soft: #eef4f1;
+      --bg: #f3f7fb;
+      --card: #ffffff;
+      --ink: #1b2420;
+      --muted: #526159;
+      --line: #dbe5ee;
+      --wa: #159b4b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.8;
+    }
+    a { text-decoration: none; }
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; }
+    .topbar a { color: #fff; font-weight: 700; }
+    .wrap { max-width: 1080px; margin: 24px auto; padding: 0 18px; }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 22px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 28px; }
+    .hero p { margin: 0 0 16px; color: #e8f3ff; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14px;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn-primary { background: #ffcf19; color: var(--navy); }
+    .btn-wa { background: var(--wa); color: #fff; }
+    .btn-light { background: #fff; color: var(--navy); }
+    .btn-outline { background: var(--brand-soft); color: var(--brand); border: 1px solid #c6dbd0; }
+
+    .grid-2 { display: grid; grid-template-columns: 1.25fr .95fr; gap: 18px; margin-bottom: 22px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 { margin: 0 0 12px; font-size: 20px; color: var(--navy); }
+
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 13px; font-weight: 700; color: var(--navy); }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c8d6e3;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      background: #fff;
+    }
+    textarea { min-height: 92px; resize: vertical; }
+
+    .contact-blocks { display: grid; gap: 12px; }
+    .c-box {
+      border: 1px solid var(--line);
+      border-right: 4px solid var(--brand);
+      border-radius: 12px;
+      padding: 12px 14px;
+      background: #fafcfd;
+    }
+    .c-box strong { display: block; color: var(--navy); font-size: 15px; }
+    .c-box span { color: var(--muted); font-size: 13px; display: block; }
+
+    .codes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .code-item {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      background: #fff;
+    }
+    .code-tag {
+      display: inline-block;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .disclaimer-box {
+      background: #fffdf5;
+      border: 1px solid #f0dca0;
+      border-right: 5px solid #c58b00;
+      border-radius: 14px;
+      padding: 18px;
+      margin: 22px 0;
+    }
+    .disclaimer-box h2 { margin: 0 0 8px; color: #7a5200; font-size: 19px; }
+
+    .faq-list details {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+    .faq-list summary { font-weight: 700; color: var(--navy); cursor: pointer; }
+    .faq-list p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+
+    footer {
+      margin-top: 28px;
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      border-radius: 16px 16px 0 0;
+    }
+    footer a { color: #ffcf19; font-weight: 700; }
+
+    @media (max-width: 820px) {
+      .grid-2, .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "كم تكلفة الكشف والفحص المنزلي؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "رسوم الكشف والفحص المنزلي دون نقل الجهاز 250 جنيه، مع توضيح تكلفة الإصلاح قبل البدء."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما مدة الضمان ومواعيد العمل؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نقدم ضمان 6 شهور على الإصلاح وقطع الغيار المستبدلة، ونعمل يوميًا من 9 صباحًا حتى 11 مساءً."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "ما المناطق التي تشملها الخدمة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "نغطي القاهرة والجيزة والإسكندرية والغردقة ومعظم المحافظات."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="./">المتحدة لصيانة الأجهزة المنزلية</a>
+    <nav>
+      <a href="./">الرئيسية</a>
+      <a href="brands.html">دليل الماركات</a>
+      <a href="governorates.html">دليل المحافظات</a>
+      <a href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener">طلب الخدمة الرئيسي</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>طلب صيانة منزلية</h1>
+      <p>فحص منزلي دون نقل (كشف 250 جنيه) • ضمان 6 شهور • يوميًا 9 ص – 11 م • القاهرة، الجيزة، الإسكندرية، الغردقة ومعظم المحافظات</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener">نموذج طلب الخدمة في الرئيسية (almot7da.com)</a>
+        <a class="btn btn-wa" href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب مباشر: 01016850585</a>
+        <a class="btn btn-light" href="tel:01016850585">اتصال هاتفي</a>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <!-- نموذج طلب صيانة سريع -->
+      <div class="card">
+        <h2>نموذج حجز سريع (يجهّز طلبك للواتساب)</h2>
+        <form id="serviceForm" class="form-grid">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" type="text" placeholder="مثال: أحمد محمود" required>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الهاتف</label>
+            <input id="phone" type="tel" placeholder="01xxxxxxxxx" required>
+          </div>
+          <div class="field">
+            <label for="area">المحافظة / المنطقة</label>
+            <input id="area" type="text" placeholder="القاهرة / الجيزة / الإسكندرية / الغردقة" required>
+          </div>
+          <div class="field">
+            <label for="appliance">نوع الجهاز</label>
+            <select id="appliance">
+              <option>ثلاجة</option>
+              <option>غسالة</option>
+              <option>ديب فريزر</option>
+              <option>غسالة أطباق</option>
+              <option>مجفف ملابس</option>
+              <option>بوتاجاز</option>
+              <option>سخان</option>
+              <option>تكييف</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="brand">الماركة وكود العطل (إن وُجد)</label>
+            <input id="brand" type="text" placeholder="مثال: سامسونج / كريازي / توشيبا — كود 4E">
+          </div>
+          <div class="field full">
+            <label for="notes">وصف المشكلة</label>
+            <textarea id="notes" placeholder="اكتب باختصار ما يحدث في الجهاز..."></textarea>
+          </div>
+          <div class="field full">
+            <div class="cta-row">
+              <button type="submit" class="btn btn-wa">إرسال الطلب عبر واتساب</button>
+              <button type="button" id="copySummary" class="btn btn-outline">نسخ ملخص الطلب</button>
+              <a href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener" class="btn btn-light" style="border:1px solid var(--line)">فتح صفحة الطلب في الرئيسية</a>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- بلوكات الاتصال والمنصات -->
+      <aside class="card">
+        <h2>بلوكات الاتصال والربط</h2>
+        <div class="contact-blocks">
+          <div class="c-box">
+            <strong>الخط الرئيسي — اتصال وواتساب</strong>
+            <span>01016850585 • يوميًا من 9 ص إلى 11 م</span>
+            <a href="tel:01016850585">اتصال الآن</a> | <a href="https://wa.me/201016850585" target="_blank" rel="noopener">واتساب</a>
+          </div>
+          <div class="c-box">
+            <strong>صفحة طلب الصيانة في الموقع الرئيسي</strong>
+            <span>النموذج الرسمي الكامل على المتحدة</span>
+            <a href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener">https://www.almot7da.com/request-service/</a>
+          </div>
+          <div class="c-box">
+            <strong>المراكز والأدلة المرتبطة</strong>
+            <span>تصفح الماركات والمنصات الرسمية للشبكة</span>
+            <a href="brands.html">دليل الماركات</a> •
+            <a href="https://start.me/p/bpgrJr" target="_blank" rel="noopener">start.me</a> •
+            <a href="https://almot7da-maintenance.blogspot.com" target="_blank" rel="noopener">بلوجر</a>
+          </div>
+          <div class="c-box">
+            <strong>القنوات الاجتماعية</strong>
+            <span>متابعة الإرشادات والفيديوهات</span>
+            <a href="https://www.facebook.com/almot7daa" target="_blank" rel="noopener">فيسبوك</a> •
+            <a href="https://youtube.com/@almot7da_service" target="_blank" rel="noopener">يوتيوب</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- بلوك أكواد الأعطال السريعة -->
+    <section class="card" style="margin-bottom:22px;">
+      <h2>أكواد أعطال شائعة قبل طلب الفحص</h2>
+      <div class="codes-grid">
+        <div class="code-item">
+          <span class="code-tag">الغسالات</span>
+          <strong>OE / ND / 5E</strong>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--muted);">مشكلة في طرد أو تصريف المياه؛ يُنصح بفحص فلتر الصرف وخرطوم الطرد.</p>
+        </div>
+        <div class="code-item">
+          <span class="code-tag">الغسالات</span>
+          <strong>IE / 4E</strong>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--muted);">تأخر أو انقطاع سحب المياه؛ راجع محبس المياه وفلتر الدخول.</p>
+        </div>
+        <div class="code-item">
+          <span class="code-tag">الثلاجات</span>
+          <strong>rd / rE / 22E</strong>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--muted);">خلل في حساس الحرارة أو مروحة التبريد أو دورة الإذابة.</p>
+        </div>
+        <div class="code-item">
+          <span class="code-tag">الديب فريزر</span>
+          <strong>تنبيه حرارة / HI</strong>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--muted);">ارتفاع درجة التجميد؛ تحقق من غلق الباب وعدم انسداد فتحات الهواء.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- استقلاليتنا وإخلاء المسؤولية -->
+    <section class="disclaimer-box">
+      <h2>استقلاليتنا وإخلاء المسؤولية</h2>
+      <p style="margin:0 0 8px;">
+        <strong>المتحدة لصيانة الأجهزة المنزلية</strong> مركز صيانة مستقل يعمل خارج التوكيلات الرسمية، ولا يمثل أو يدّعي الانتماء الرسمي لأي علامة تجارية مذكورة في الموقع أو دليل الماركات.
+      </p>
+      <p style="margin:0;font-size:14px;color:#5c4714;">
+        تُعرض أسماء الماركات وأكواد الأعطال لأغراض تعريفية وإرشادية لتسهيل تشخيص المشكلة. رسوم الكشف المنزلي <strong>250 جنيه</strong>، ويُطبق <strong>ضمان 6 شهور</strong> على الإصلاح وقطع الغيار وفق الفاتورة، مع التغطية في <strong>القاهرة، الجيزة، الإسكندرية، الغردقة ومعظم المحافظات</strong>.
+      </p>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section class="card faq-list">
+      <h2>الأسئلة الشائعة</h2>
+      <details open>
+        <summary>هل يتم إصلاح الجهاز في المنزل بدون نقل؟</summary>
+        <p>نعم، الأولوية للفحص والإصلاح المنزلي، وفي حال الحاجة لأي إجراء خاص يتم توضيح ذلك مسبقًا.</p>
+      </details>
+      <details>
+        <summary>كم رسوم الكشف وهل يوجد ضمان؟</summary>
+        <p>الكشف المنزلي 250 جنيه، ويشمل الإصلاح وقطع الغيار ضمان 6 شهور.</p>
+      </details>
+      <details>
+        <summary>ما هي مواعيد العمل؟</summary>
+        <p>يوميًا من الساعة 9:00 صباحًا حتى 11:00 مساءً.</p>
+      </details>
+      <details>
+        <summary>كيف أضمن وصول طلبي لصفحة الحجز الرئيسية؟</summary>
+        <p>يمكنك إرسال الملخص عبر واتساب مباشرة أو الضغط على زر «طلب الخدمة في الرئيسية» المتصل بـ almot7da.com/request-service/.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>المتحدة لصيانة الأجهزة المنزلية • 01016850585 • <a href="https://www.almot7da.com/request-service/" target="_blank" rel="noopener">طلب صيانة منزلية — الرئيسية</a></p>
+    <p>مركز صيانة مستقل غير تابع للتوكيلات الرسمية • كشف 250 جنيه • ضمان 6 شهور • 9 ص – 11 م</p>
+  </footer>
+
+  <script>
+    function buildSummary() {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const area = document.getElementById('area').value.trim();
+      const appliance = document.getElementById('appliance').value;
+      const brand = document.getElementById('brand').value.trim();
+      const notes = document.getElementById('notes').value.trim();
+      return [
+        'طلب صيانة منزلية - المتحدة',
+        'الاسم: ' + name,
+        'الهاتف: ' + phone,
+        'المنطقة: ' + area,
+        'الجهاز: ' + appliance,
+        brand ? 'الماركة/الكود: ' + brand : '',
+        notes ? 'المشكلة: ' + notes : ''
+      ].filter(Boolean).join('\n');
+    }
+
+    document.getElementById('serviceForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const text = encodeURIComponent(buildSummary());
+      window.open('https://wa.me/201016850585?text=' + text, '_blank', 'noopener');
+    });
+
+    document.getElementById('copySummary').addEventListener('click', function() {
+      const summary = buildSummary();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(summary).then(() => alert('تم نسخ ملخص الطلب'));
+      }
+    });
+  </script>
+</body>
+</html>
