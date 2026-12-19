@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل الماركات والمنصات | المتحدة لصيانة الأجهزة المنزلية</title>
+  <style>
+    :root {
+      --bg: #f4f6f5;
+      --surface: #ffffff;
+      --ink: #1b2420;
+      --muted: #526159;
+      --line: #dce5df;
+      --brand: #2d5a47;
+      --brand-soft: #eef4f1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, Tahoma, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      margin-bottom: 20px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 24px; color: var(--brand); }
+    .hero p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .badge {
+      background: var(--brand-soft);
+      color: var(--brand);
+      border: 1px solid #cfe0d6;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin: 26px 0 12px;
+    }
+    .section-title h2 { margin: 0; font-size: 20px; color: var(--brand); }
+    .section-title span { font-size: 13px; color: var(--muted); }
+
+    /* شبكة بلوكات الماركات */
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 12px;
+    }
+    .brand-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .brand-block:hover {
+      transform: translateY(-2px);
+      border-color: var(--brand);
+    }
+    .logo-chip {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+      flex-shrink: 0;
+      background: var(--brand);
+    }
+    .brand-meta strong { display: block; font-size: 15px; }
+    .brand-meta small { color: var(--muted); font-size: 12px; }
+
+    /* ألوان شعارات مبسطة لكل ماركة */
+    .c-toshiba { background: #c8102e; }
+    .c-samsung { background: #1428a0; }
+    .c-lg { background: #a50034; }
+    .c-kiriazi { background: #1e7f43; }
+    .c-zanussi { background: #1f4e78; }
+    .c-ariston { background: #005587; }
+    .c-beko { background: #003366; }
+    .c-haier { background: #005aa7; }
+    .c-hitachi { background: #b81d24; }
+    .c-sharp { background: #c4161c; }
+    .c-hisense { background: #008080; }
+    .c-frigidaire { background: #2c4c7e; }
+    .c-whirlpool { background: #2b3a4a; }
+    .c-indesit { background: #0066b2; }
+    .c-hoover { background: #1d2d44; }
+    .c-westinghouse { background: #27496d; }
+    .c-unionaire { background: #3b5998; }
+    .c-fresh { background: #2e7d32; }
+    .c-whitepoint { background: #37474f; }
+    .c-universal { background: #455a64; }
+    .c-tornado { background: #b71c1c; }
+    .c-candy { background: #0277bd; }
+    .c-daewoo { background: #1565c0; }
+    .c-fagor { background: #00695c; }
+    .c-carrier { background: #0d47a1; }
+    .c-whitewhale { background: #263238; }
+
+    /* قسم المنصات والسوشيال ميديا */
+    .hubs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .hub-btn {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-right: 4px solid var(--brand);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .hub-btn span {
+      display: block;
+      font-weight: 400;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .footer-note {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>المتحدة لصيانة الأجهزة المنزلية — دليل الماركات</h1>
+      <p>فحص منزلي دون نقل (كشف 250 جنيه) • ضمان 6 شهور • يوميًا 9 ص – 11 م • القاهرة، الجيزة، الإسكندرية، الغردقة ومعظم المحافظات • اتصال/واتساب: 01016850585</p>
+      <div class="badges">
+        <span class="badge">25 ماركة جاهزة (قابل للزيادة)</span>
+        <span class="badge">مركز صيانة مستقل غير تابع للتوكيلات الرسمية</span>
+      </div>
+    </header>
+
+    <div class="section-title">
+      <h2>الماركات</h2>
+      <span>بلوكات قابلة للتوسع — إضافة الأجهزة لاحقًا</span>
+    </div>
+
+    <section class="brands-grid" id="brands-list">
+      <!-- بلوك 1: توشيبا -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%AA%D9%88%D8%B4%D9%8A%D8%A8%D8%A7/" target="_blank" rel="noopener">
+        <div class="logo-chip c-toshiba">TSB</div>
+        <div class="brand-meta"><strong>صيانة توشيبا</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 2: سامسونج -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC/" target="_blank" rel="noopener">
+        <div class="logo-chip c-samsung">SMS</div>
+        <div class="brand-meta"><strong>صيانة سامسونج</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 3: ال جي -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84-%D8%AC%D9%8A/" target="_blank" rel="noopener">
+        <div class="logo-chip c-lg">LG</div>
+        <div class="brand-meta"><strong>صيانة ال جي</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 4: كريازي -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%83%D8%B1%D9%8A%D8%A7%D8%B2%D9%8A/" target="_blank" rel="noopener">
+        <div class="logo-chip c-kiriazi">KRZ</div>
+        <div class="brand-meta"><strong>صيانة كريازي</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 5: زانوسي -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%B2%D8%A7%D9%86%D9%88%D8%B3%D9%8A/" target="_blank" rel="noopener">
+        <div class="logo-chip c-zanussi">ZNS</div>
+        <div class="brand-meta"><strong>صيانة زانوسي</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 6: اريستون -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D8%B1%D9%8A%D8%B3%D8%AA%D9%88%D9%86/" target="_blank" rel="noopener">
+        <div class="logo-chip c-ariston">ARS</div>
+        <div class="brand-meta"><strong>صيانة اريستون</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 7: بيكو -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%A8%D9%8A%D9%83%D9%88/" target="_blank" rel="noopener">
+        <div class="logo-chip c-beko">BKO</div>
+        <div class="brand-meta"><strong>صيانة بيكو</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 8: هاير -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%87%D8%A7%D9%8A%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-haier">HXR</div>
+        <div class="brand-meta"><strong>صيانة هاير</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 9: هيتاشي -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%87%D9%8A%D8%AA%D8%A7%D8%B4%D9%8A/" target="_blank" rel="noopener">
+        <div class="logo-chip c-hitachi">HTC</div>
+        <div class="brand-meta"><strong>صيانة هيتاشي</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 10: شارب -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%B4%D8%A7%D8%B1%D8%A8/" target="_blank" rel="noopener">
+        <div class="logo-chip c-sharp">SHP</div>
+        <div class="brand-meta"><strong>صيانة شارب</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 11: هايسنس -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%87%D8%A7%D9%8A%D8%B3%D9%86%D8%B3/" target="_blank" rel="noopener">
+        <div class="logo-chip c-hisense">HSN</div>
+        <div class="brand-meta"><strong>صيانة هايسنس</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 12: فريجيدير -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D8%B1%D9%8A%D8%AC%D9%8A%D8%AF%D9%8A%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-frigidaire">FRG</div>
+        <div class="brand-meta"><strong>صيانة فريجيدير</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 13: ويرلبول -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D9%8A%D8%B1%D8%A8%D9%88%D9%84/" target="_blank" rel="noopener">
+        <div class="logo-chip c-whirlpool">WHR</div>
+        <div class="brand-meta"><strong>صيانة ويرلبول</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 14: اندست -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%86%D8%AF%D8%B3%D8%AA/" target="_blank" rel="noopener">
+        <div class="logo-chip c-indesit">IND</div>
+        <div class="brand-meta"><strong>صيانة اندست</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 15: هوفر -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%87%D9%88%D9%81%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-hoover">HVR</div>
+        <div class="brand-meta"><strong>صيانة هوفر</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 16: وايت وستنجهاوس -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%8A%D8%AA-%D9%88%D8%B3%D8%AA%D9%86%D8%AC%D9%87%D8%A7%D9%88%D8%B3/" target="_blank" rel="noopener">
+        <div class="logo-chip c-westinghouse">WST</div>
+        <div class="brand-meta"><strong>صيانة وايت وستنجهاوس</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 17: يونيون اير -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%88%D9%86-%D8%A7%D9%8A%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-unionaire">UNA</div>
+        <div class="brand-meta"><strong>صيانة يونيون اير</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 18: فريش -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D8%B1%D9%8A%D8%B4/" target="_blank" rel="noopener">
+        <div class="logo-chip c-fresh">FRS</div>
+        <div class="brand-meta"><strong>صيانة فريش</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 19: وايت بوينت -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%8A%D8%AA-%D8%A8%D9%88%D9%8A%D9%86%D8%AA/" target="_blank" rel="noopener">
+        <div class="logo-chip c-whitepoint">WPT</div>
+        <div class="brand-meta"><strong>صيانة وايت بوينت</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 20: يونيفرسال -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D8%B1%D8%B3%D8%A7%D9%84/" target="_blank" rel="noopener">
+        <div class="logo-chip c-universal">UNV</div>
+        <div class="brand-meta"><strong>صيانة يونيفرسال</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 21: تورنيدو -->
+      <a class="brand-block" href="https://www.almot7da.com/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D8%AA%D9%88%D8%B1%D9%86%D9%8A%D8%AF%D9%88/" target="_blank" rel="noopener">
+        <div class="logo-chip c-tornado">TRN</div>
+        <div class="brand-meta"><strong>صيانة تورنيدو</strong><small>صفحة الخدمة</small></div>
+      </a>
+      <!-- بلوك 22: كاندي -->
+      <a class="brand-block" href="https://www.almot7da.com/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%83%D8%A7%D9%86%D8%AF%D9%8A/" target="_blank" rel="noopener">
+        <div class="logo-chip c-candy">CND</div>
+        <div class="brand-meta"><strong>صيانة كاندي</strong><small>صفحة الخدمة</small></div>
+      </a>
+      <!-- بلوك 23: دايو -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D8%AF%D8%A7%D9%8A%D9%88/" target="_blank" rel="noopener">
+        <div class="logo-chip c-daewoo">DWO</div>
+        <div class="brand-meta"><strong>صيانة دايو</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 24: فاجور -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D8%A7%D8%AC%D9%88%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-fagor">FGR</div>
+        <div class="brand-meta"><strong>صيانة فاجور</strong><small>صفحة الماركة</small></div>
+      </a>
+      <!-- بلوك 25: كاريير -->
+      <a class="brand-block" href="https://www.almot7da.com/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D8%AA%D9%83%D9%8A%D9%8A%D9%81%D8%A7%D8%AA-%D9%83%D8%A7%D8%B1%D9%8A%D9%8A%D8%B1/" target="_blank" rel="noopener">
+        <div class="logo-chip c-carrier">CRR</div>
+        <div class="brand-meta"><strong>صيانة كاريير</strong><small>صفحة الخدمة</small></div>
+      </a>
+      <!-- بلوك 26: وايت ويل (مضافة لتمام القائمة المرسلة) -->
+      <a class="brand-block" href="https://www.almot7da.com/category/%D9%85%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D9%8A%D8%AA-%D9%88%D9%8A%D9%84/" target="_blank" rel="noopener">
+        <div class="logo-chip c-whitewhale">WWL</div>
+        <div class="brand-meta"><strong>صيانة وايت ويل</strong><small>صفحة الماركة</small></div>
+      </a>
+    </section>
+
+    <div class="section-title">
+      <h2>المنصات والسوشيال ميديا (منفصلة عن الماركات)</h2>
+      <span>شبكة الربط الأساسية</span>
+    </div>
+
+    <section class="hubs-grid">
+      <a class="hub-btn" href="https://www.almot7da.com/" target="_blank" rel="noopener">الموقع الرئيسي<span>almot7da.com</span></a>
+      <a class="hub-btn" href="https://almot7da-maintenance.blogspot.com" target="_blank" rel="noopener">مدونة المتحدة بلوجر<span>Blogger Hub</span></a>
+      <a class="hub-btn" href="https://almotahda-maintenance.github.io/almotahda-articles/" target="_blank" rel="noopener">مقالات GitHub<span>Articles Hub</span></a>
+      <a class="hub-btn" href="https://start.me/p/bpgrJr" target="_blank" rel="noopener">لوحة start.me<span>Resource Directory</span></a>
+      <a class="hub-btn" href="https://codepen.io/aeodcijj-the-flexboxer" target="_blank" rel="noopener">صفحة CodePen<span>Interactive Card</span></a>
+      <a class="hub-btn" href="https://padlet.com/almot7da/" target="_blank" rel="noopener">لوحة Padlet<span>Documentation Board</span></a>
+      <a class="hub-btn" href="https://allmylinks.com/almot7da" target="_blank" rel="noopener">AllMyLinks<span>Quick Mirrors</span></a>
+      <a class="hub-btn" href="https://www.facebook.com/almot7daa" target="_blank" rel="noopener">فيسبوك<span>Facebook Page</span></a>
+      <a class="hub-btn" href="https://youtube.com/@almot7da_service" target="_blank" rel="noopener">يوتيوب<span>YouTube Channel</span></a>
+      <a class="hub-btn" href="tel:01016850585">اتصال / واتساب<span>01016850585</span></a>
+    </section>
+
+    <footer class="footer-note">
+      مركز صيانة مستقل غير تابع للتوكيلات الرسمية • كشف 250 جنيه • ضمان 6 شهور • يوميًا 9 ص – 11 م
+    </footer>
+  </div>
+</body>
+</html>
